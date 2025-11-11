@@ -1,0 +1,116 @@
+:root {
+  --black: #000000ff;
+  --oxford-blue: #14213dff;
+  --orange-web: #fca311ff;
+  --platinum: #e5e5e5ff;
+  --white: #ffffffff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--platinum); 
+  color: var(--oxford-blue);         
+}
+
+header {
+  background: linear-gradient(to bottom, var(--oxford-blue) 60%, var(--black) 80%);
+  color: var(--white);                
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: var(--orange-web);           
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: var(--white);                
+}
+
+section {
+  padding: 25px;
+  background-color: var(--white);     
+  margin: 20px auto;
+  color : var(--white);
+  border-radius: 10px;
+  max-width: 800px;                   
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  text-align: left;
+}
+
+section img {
+  display: block;
+  margin: 0 auto 15px auto;         
+                  
+  width: 150px;                      
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid var(--black); 
+}
+
+h2 {
+  color: var(--oxford-blue);
+  margin-bottom: 10px;
+}
+
+p {
+  color: var(--white);
+  line-height: 1.6;
+}
+
+button {
+  background-color: var(--orange-web);
+  color: var(--white);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--oxford-blue);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: var(--oxford-blue);
+  color: var(--white);
+}
+
+.section-text {
+  color: var(--black);
+}
+
+section ul, 
+section ul li {
+  color: var(--black); 
+}
+
+section ul {
+  padding-left: 0;             
+  list-style-position: inside;  
+  list-style-type: none;       
+  color: var(--black);          
+  font-size: 18px;              
+}
+
+section ul li {
+  margin: 8px 0;               
+}
+
+.contact-text {
+  color: var(--black);   /* black text */
+  font-size: 18px;
+  font-weight: bold;     /* optional */
+}
+
+
