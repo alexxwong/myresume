@@ -7,7 +7,7 @@
 Learn how to create and publish a simple personal website using HTML, CSS, and GitHub Pages.
 
 ## Resume Link
-[View My Website]()
+[View My Website](https://alexxwong.github.io/myresume/)
 
 ## Mistake in Git/GitHub Instructions
 The original instructions didn’t clarify the correct order of `.git push` and `.git branch -M main`.
